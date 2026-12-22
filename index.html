@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b14">
+<title>JARVIS — AR Stage 1</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b14;color:#eef5ff;font-family:system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%}
+#panel{position:fixed;z-index:5;top:max(14px,env(safe-area-inset-top));left:14px;right:14px;pointer-events:none}
+#status{display:inline-block;max-width:100%;padding:9px 12px;border:1px solid #26364e;border-radius:12px;background:rgba(5,12,25,.8);font-size:13px;line-height:1.35}
+#controls{position:fixed;z-index:6;left:0;right:0;bottom:max(22px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:12px;padding:0 16px}
+button{min-height:48px;padding:0 20px;border:0;border-radius:14px;color:#06101e;background:#8bd5ff;font-size:15px;font-weight:700}
+button:disabled{opacity:.55}#exit-ar{display:none;background:#d7e6f5}
+#hint{position:fixed;z-index:4;left:16px;right:16px;bottom:max(84px,calc(env(safe-area-inset-bottom) + 70px));text-align:center;font-size:12px;text-shadow:0 1px 5px #000;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="panel"><div id="status">Checking AR support…</div></div>
+<div id="hint">Move your phone slowly to find a floor or table.</div>
+<div id="controls"><button id="enter-ar" type="button" style="display:none">Enter AR</button><button id="exit-ar" type="button">Exit AR</button></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
